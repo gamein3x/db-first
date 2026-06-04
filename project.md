@@ -28,3 +28,13 @@
 | `n_of_doors` | TINYINT | UNSIGNED, NOT NULL | | Es. 3, 5 |
 | `n_of_seats` | TINYINT | UNSIGNED, NOT NULL | | Es. 2, 4, 5, 7 |
 | `description` | TEXT | NULL | | |
+
+## Damages
+
+| `id` | BIGINT | UNSIGNED, AUTO_INCREMENT | PRIMARY KEY | |
+| `dmg_status` | ENUM('Severo', 'Moderato', 'Buono', 'Ottimo') | NOT NULL, DEFAULT 'Ottimo' | | |
+
+## Vehicles_Damages
+
+| `vehicle_id` |INT | UNSIGNED, NOT NULL | PRIMARY KEY, FOREIGN KEY | Riferimento a `veicoli(id)` |
+`damage_id` | INT | UNSIGNED, NOT NULL | PRIMARY KEY, FOREIGN KEY | Riferimento a `optional(id)` |
